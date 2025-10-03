@@ -20,13 +20,13 @@ export const metadata: Metadata = {
     'Frontend',
     'Backend',
   ],
-  authors: [{ name: 'Patricio Corbalan', url: 'http://localhost:3000' }],
+  authors: [{ name: 'Patricio Corbalan', url: 'https://portafolio-one-hazel.vercel.app/' }],
   creator: 'Patricio Corbalan',
   openGraph: {
     title: 'Patricio Corbalan | Desarrollador Web Full Stack',
     description:
       'Descubre el portafolio de Patricio Corbalan, con proyectos destacados en desarrollo web moderno.',
-    url: 'http://localhost:3000',
+    url: 'https://portafolio-one-hazel.vercel.app/',
     siteName: 'Patricio Corbalan',
     images: [
       {
