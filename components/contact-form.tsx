@@ -9,7 +9,7 @@ import { Label } from "@/components/ui/label"
 import { Send } from "lucide-react"
 
 // 1. Importar EmailJS
-import emailjs from "emailjs-com"
+import emailjs from "@emailjs/browser"
 
 export function ContactForm() {
   const [formData, setFormData] = useState({
